@@ -1,0 +1,9 @@
+README
+.env
+# Ignore the environment file
+Dockerfile
+# Ignore the Dockerfile
+
+docker-compose.yaml
+# Ignore make
+Makefile
